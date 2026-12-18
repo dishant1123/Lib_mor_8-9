@@ -59,5 +59,28 @@ id    name   salary     city      delhi   mumbai   junagath   kerala
 4     heena  105000             0         0         0         1
 
 """
+"""
+Task 1 - Missing Value Handling
 
+1. Load the CSV file using Pandas.
+2. Check missing values using isnull().sum().
+3. Display rows containing missing values.
+4. Find the percentage of missing values.
+5. Remove missing values using dropna().
 
+Task 2 - Using fillna()
+
+1. Fill missing Age using mean.
+2. Fill missing Annual_Spend_INR using median.
+3. Fill missing Gender using mode.
+4. Fill missing City using mode.
+5. Fill missing Product_Rating using mean.
+
+Task 3 - Encoding
+
+Encoding	Column	Practice
+Label Encoding	Gender	Female / Male
+One-Hot Encoding	City	Ahmedabad, Surat, Rajkot, Vadodara
+Ordinal Encoding	Membership_Level	Bronze, Silver, Gold, Platinum
+Label Encoding	Repeat_Customer	Yes / No
+"""

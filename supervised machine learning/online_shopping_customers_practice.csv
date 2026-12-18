@@ -1,0 +1,51 @@
+Customer_ID,Age,Gender,City,Product_Category,Membership_Level,Payment_Method,Annual_Spend_INR,Product_Rating,Repeat_Customer
+1001,24.0,Female,Ahmedabad,Electronics,Gold,Credit Card,18500.0,4.5,Yes
+1002,31.0,Male,Surat,Clothing,Silver,UPI,,3.8,No
+1003,,Female,Vadodara,Home & Kitchen,Bronze,Cash,6500.0,4.1,Yes
+1004,42.0,Male,Rajkot,Electronics,,Net Banking,32000.0,4.7,Yes
+1005,35.0,Female,,Beauty,Gold,UPI,2800.0,4.3,No
+1006,22.0,Male,Surat,,Bronze,Credit Card,5100.0,3.5,No
+1007,29.0,Female,Vadodara,Electronics,Silver,UPI,22500.0,,Yes
+1008,38.0,,Ahmedabad,Home & Kitchen,Gold,Cash,8900.0,4.0,Yes
+1009,26.0,Female,Rajkot,Beauty,Silver,,1900.0,4.2,No
+1010,45.0,Male,Surat,Electronics,Platinum,Net Banking,,4.8,Yes
+1011,33.0,Female,Ahmedabad,Clothing,Gold,UPI,7200.0,4.4,
+1012,,Male,Vadodara,Home & Kitchen,Bronze,Cash,5600.0,3.7,No
+1013,30.0,Female,Rajkot,Electronics,,Credit Card,19800.0,4.5,Yes
+1014,41.0,Male,Ahmedabad,Beauty,Gold,UPI,3500.0,4.1,No
+1015,23.0,Female,Surat,Clothing,Bronze,Cash,4600.0,,No
+1016,36.0,Male,,Electronics,Platinum,Credit Card,29500.0,4.9,Yes
+1017,32.0,Female,Rajkot,Home & Kitchen,Silver,Net Banking,7800.0,4.0,Yes
+1018,25.0,Male,Ahmedabad,Beauty,Bronze,UPI,,3.9,No
+1019,39.0,,Surat,Electronics,Gold,Credit Card,26000.0,4.6,Yes
+1020,28.0,Male,Vadodara,Clothing,Silver,Cash,6300.0,3.8,No
+1021,34.0,Female,Ahmedabad,,Gold,UPI,9200.0,4.2,Yes
+1022,21.0,Male,Rajkot,Clothing,Bronze,Credit Card,3900.0,3.4,No
+1023,44.0,Female,Surat,Electronics,Platinum,,38500.0,4.8,Yes
+1024,,Male,Ahmedabad,Beauty,Silver,UPI,3100.0,4.0,No
+1025,29.0,Female,Vadodara,Clothing,Gold,Credit Card,8400.0,4.3,Yes
+1026,26.0,Male,Surat,Home & Kitchen,Bronze,Cash,5900.0,,No
+1027,40.0,Female,Rajkot,Electronics,Platinum,UPI,34000.0,4.9,Yes
+1028,33.0,Male,Ahmedabad,Clothing,,Net Banking,7100.0,4.1,Yes
+1029,24.0,Female,Surat,Beauty,Bronze,UPI,2300.0,3.8,
+1030,31.0,Male,,Electronics,Gold,Credit Card,21500.0,4.5,Yes
+1031,27.0,Female,Ahmedabad,Home & Kitchen,Silver,Cash,6800.0,4.0,No
+1032,43.0,Male,Rajkot,Electronics,Platinum,Net Banking,,4.7,Yes
+1033,35.0,,Surat,Clothing,Gold,UPI,8100.0,4.4,Yes
+1034,22.0,Male,Ahmedabad,Beauty,Bronze,Cash,1800.0,3.5,No
+1035,38.0,Female,Vadodara,,Gold,Credit Card,27500.0,4.6,Yes
+1036,30.0,Male,Rajkot,Home & Kitchen,Silver,UPI,7600.0,4.1,Yes
+1037,,Female,Surat,Clothing,Bronze,Net Banking,4900.0,3.7,No
+1038,46.0,Male,Ahmedabad,Electronics,Platinum,Credit Card,43000.0,4.9,Yes
+1039,32.0,Female,Vadodara,Beauty,Silver,,2900.0,4.2,No
+1040,28.0,Male,Surat,Home & Kitchen,Gold,Cash,8700.0,4.3,Yes
+1041,36.0,Female,Rajkot,Electronics,Gold,Credit Card,24500.0,,Yes
+1042,23.0,Male,,Clothing,Bronze,UPI,4400.0,3.6,No
+1043,41.0,Female,Surat,Electronics,Platinum,Net Banking,36500.0,4.8,Yes
+1044,34.0,Male,Vadodara,Beauty,Silver,Cash,3200.0,4.0,No
+1045,,Female,Rajkot,Home & Kitchen,Gold,UPI,9400.0,4.4,Yes
+1046,26.0,Male,Ahmedabad,Clothing,Bronze,Credit Card,5300.0,3.8,No
+1047,39.0,Female,Surat,Electronics,Platinum,Net Banking,,4.7,Yes
+1048,31.0,Male,Vadodara,Home & Kitchen,Silver,UPI,7400.0,4.1,Yes
+1049,24.0,Female,Ahmedabad,Beauty,Bronze,Cash,2050.0,3.7,No
+1050,37.0,Male,Rajkot,Electronics,Gold,Credit Card,28500.0,4.5,Yes
