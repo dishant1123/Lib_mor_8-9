@@ -1,0 +1,13 @@
+EmployeeID,Age,Experience,Salary,Department,Education,City,Attrition
+101,25.0,2.0,25000.0,IT,Graduate,Ahmedabad,No
+102,30.0,5.0,40000.0,HR,Postgraduate,Mumbai,No
+103,28.0,,35000.0,Sales,Graduate,Ahmedabad,Yes
+104,35.0,10.0,60000.0,IT,PhD,Delhi,No
+105,,3.0,30000.0,HR,School,Mumbai,Yes
+106,40.0,15.0,,Sales,Postgraduate,Delhi,No
+107,29.0,4.0,38000.0,,Graduate,Ahmedabad,No
+108,32.0,8.0,50000.0,IT,Postgraduate,,Yes
+109,26.0,2.0,28000.0,Sales,School,Mumbai,No
+110,45.0,18.0,75000.0,HR,PhD,Delhi,No
+111,31.0,6.0,42000.0,IT,,Ahmedabad,Yes
+112,38.0,12.0,65000.0,Sales,Graduate,Mumbai,No
