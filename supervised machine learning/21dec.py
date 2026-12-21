@@ -122,3 +122,5 @@ select_features = X.columns[ref_model.support_]
 print(select_features)
 
 # rank  : 
+
+# accuracy  : 
