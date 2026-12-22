@@ -5,6 +5,7 @@ from sklearn.datasets import load_breast_cancer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import mean_squared_error,mean_absolute_error,r2_score
 from sklearn.feature_selection import RFE
+from sklearn.metrics import accuracy_score
 """
 df =pd.DataFrame({
     'bedrooms' : [1,2,3,4,5,6] ,
@@ -104,10 +105,17 @@ y = pd.Series(data.target)
 # missing  value  : 
 """
 print(X.isnull().sum())
-"""
+""" 
+# train test  split :
+X_train,X_test,y_train,y_test = train_test_split(X,
+                                                 y,
+                                                 test_size=0.2,
+                                                 random_state=0,
+                                                 stratify=y)
 # scaler : 
 scaler = StandardScaler()
-X_scale = scaler.fit_transform(X)
+X_scale = scaler.fit_transform(X_train)
+X_scale_test = scaler.transform(X_test)
 
 # model : 
 model = LogisticRegression(max_iter=1000)
@@ -115,12 +123,31 @@ model = LogisticRegression(max_iter=1000)
 # apply  recursive  feature  elimination :
 ref_model =RFE(estimator=model,
                 n_features_to_select=5)
-ref_model.fit(X_scale,y)
+
+X_train_scale_ref = ref_model.fit_transform(X_scale,y_train)
+X_test_scale_ref = ref_model.transform(X_scale_test)
+
+# final  model : 
+final_model = LogisticRegression(max_iter=1000)
+final_model.fit(X_train_scale_ref,y_train)
+
+# predict : 
+y_pred = final_model.predict(X_test_scale_ref)
 
 # print features  selection  : 
 select_features = X.columns[ref_model.support_]
 print(select_features)
 
 # rank  : 
+result = pd.DataFrame({
+    "features" : X.columns,
+    "ranking" : ref_model.ranking_,
+    "select_features" :ref_model.support_
+})
+print(result)
 
 # accuracy  : 
+acc =accuracy_score(y_test,y_pred) 
+print(acc)
+
+# HW : check the above the example  for  outlier  if  outlier then use  clip method and recalculate the  all  stpes and  print  the accuracy score .
