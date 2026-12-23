@@ -68,3 +68,4 @@ result =model.predict(new_data)
 print("result : ", result)
 
 # acutal vs  predicted    : sctter with line plot
+
