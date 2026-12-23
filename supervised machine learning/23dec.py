@@ -38,8 +38,6 @@ for i in col:
 intercept  :model.intercept_  
 slope  :   model.coef_
 
-
-
 """
 
 
